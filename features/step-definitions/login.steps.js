@@ -1,5 +1,5 @@
 import { Given, When, Then } from '@cucumber/cucumber';
-import { LoginPage, HomePage } from '../../pages';
+import { LoginPage, HomePage } from '../../pages/index.js';
 
 Given(/^user is in login page$/, async () => {
   await LoginPage.open();
